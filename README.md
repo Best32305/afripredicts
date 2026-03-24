@@ -1,0 +1,2 @@
+# afripredicts
+Le Polymarket africain
